@@ -218,10 +218,10 @@ export default function App() {
         }}>
           <Box sx={{ p: 3, borderBottom: '1px solid rgba(0,0,0,0.08)' }}>
             <Typography variant="h5" fontWeight="600" gutterBottom>
-              Mesh Generator
+              Diffuse Light Generator
             </Typography>
             <Typography variant="body2" color="text.secondary">
-              Elegant mesh gradient generator
+              Elegant diffuse light gradient generator
             </Typography>
           </Box>
           
